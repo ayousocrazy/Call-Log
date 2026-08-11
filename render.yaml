@@ -1,0 +1,18 @@
+databases:
+  - name: call-sheet-db
+    plan: free
+    databaseName: callsheet
+    user: callsheet
+
+services:
+  - type: web
+    name: call-sheet
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: call-sheet-db
+          property: connectionString

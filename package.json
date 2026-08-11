@@ -1,0 +1,17 @@
+{
+  "name": "call-sheet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time cold call lead tracker for design, social, content, video, and marketing job postings.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.11.5",
+    "socket.io": "^4.7.5"
+  }
+}
